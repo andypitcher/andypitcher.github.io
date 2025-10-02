@@ -1,0 +1,11 @@
+title: andypitcher's blog
+description: >-
+  A place for my thoughts, projects, and articles.
+
+# The theme gem for GitHub Pages
+theme: jekyll-theme-minimal
+
+# Exclude files from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
